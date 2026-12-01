@@ -102,4 +102,4 @@ Code licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed
 
 ## Contact
 
-Just Knowledge: [hello\@justknowledge.org.uk](mailto:hello@justknowledge.org.uk){.email}
+Just Knowledge: [hello\@justknowledge.org.uk](mailto:hello@justknowledge.org.uk)
